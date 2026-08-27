@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EchoBeat - Musical Band</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #1a0033, #660066);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+            color: #ffcc00;
+        }
+
+        header p {
+            margin: 8px;
+            color: #ddd;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #222;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: #ff0066;
+            border-radius: 5px;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(
+                rgba(0,0,0,0.7),
+                rgba(0,0,0,0.7)
+            );
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            color: #ff0066;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 15px;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            background: #ff0066;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #ffcc00;
+            color: black;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #ffcc00;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        /* BAND MEMBERS */
+        .members {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .member {
+            background: #222;
+            width: 220px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px #000;
+        }
+
+        .member:hover {
+            transform: translateY(-5px);
+        }
+
+        .member .icon {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        .member h3 {
+            color: #ff0066;
+            margin-bottom: 8px;
+        }
+
+        /* EVENTS */
+        .events {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .event {
+            background: #222;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .event h3 {
+            color: #ff0066;
+        }
+
+        /* DOM DEMO */
+        .demo {
+            background: #1d1d1d;
+            max-width: 600px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 7px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .result {
+            color: #ffcc00;
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #660066;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>🎵 EchoBeat</h1>
+
+    <p>Feel the Music • Live the Moment</p>
+
+</header>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="#">Home</a>
+    <a href="#band">Band</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <h2>Welcome to EchoBeat</h2>
+
+    <p>
+        The ultimate musical band experience.
+    </p>
+
+    <button onclick="showMessage()">
+        Play With Us
+    </button>
+
+    <p id="message"></p>
+
+</section>
+
+
+<!-- BAND MEMBERS -->
+
+<section class="section" id="band">
+
+    <h2>Meet Our Band</h2>
+
+    <div class="members">
+
+        <div class="member">
+
+            <div class="icon">🎤</div>
+
+            <h3>Alex</h3>
+
+            <p>Lead Vocalist</p>
+
+        </div>
+
+
+        <div class="member">
+
+            <div class="icon">🎸</div>
+
+            <h3>Ryan</h3>
+
+            <p>Lead Guitarist</p>
+
+        </div>
+
+
+        <div class="member">
+
+            <div class="icon">🥁</div>
+
+            <h3>Mike</h3>
+
+            <p>Drummer</p>
+
+        </div>
+
+
+        <div class="member">
+
+            <div class="icon">🎹</div>
+
+            <h3>Sam</h3>
+
+            <p>Keyboard Player</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EVENTS -->
+
+<section class="section" id="events">
+
+    <h2>Upcoming Events</h2>
+
+    <div class="events">
+
+        <div class="event">
+
+            <h3>Rock Night</h3>
+
+            <p>Chennai</p>
+
+            <p>10 September 2026</p>
+
+        </div>
+
+
+        <div class="event">
+
+            <h3>Music Fest</h3>
+
+            <p>Coimbatore</p>
+
+            <p>18 September 2026</p>
+
+        </div>
+
+
+        <div class="event">
+
+            <h3>Live Concert</h3>
+
+            <p>Bangalore</p>
+
+            <p>25 September 2026</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DOM ELEMENT DEMONSTRATION -->
+
+<section class="section">
+
+    <h2>🎶 Music Preference</h2>
+
+    <div class="demo">
+
+        <p>
+            Enter your name and choose your favourite music.
+        </p>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+        >
+
+        <select id="music">
+
+            <option value="Rock">Rock</option>
+            <option value="Pop">Pop</option>
+            <option value="Jazz">Jazz</option>
+            <option value="Classical">Classical</option>
+
+        </select>
+
+        <br>
+
+        <button onclick="showPreference()">
+            Submit
+        </button>
+
+        <p id="preference" class="result"></p>
+
+    </div>
+
+</section>
+
+
+<!-- EVENT DEMONSTRATION -->
+
+<section class="section">
+
+    <h2>🎵 Beat Counter</h2>
+
+    <div class="demo">
+
+        <p>Click the button to count the beats!</p>
+
+        <button id="beatButton">
+            Beat 🎵
+        </button>
+
+        <p class="result">
+            Beats:
+            <span id="beatCount">0</span>
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+    <h2>Contact EchoBeat</h2>
+
+    <div class="demo">
+
+        <input
+            type="text"
+            id="fanName"
+            placeholder="Your Name"
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+        >
+
+        <br>
+
+        <button onclick="contactBand()">
+            Contact Band
+        </button>
+
+        <p id="contactMessage" class="result"></p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 EchoBeat Musical Band</p>
+
+    <p>Web Technology Lab</p>
+
+</footer>
+
+
+<script>
+
+    /* EVENT 1 - Button Click */
+
+    function showMessage() {
+
+        document.getElementById("message").innerHTML =
+            "🎸 Thanks for supporting EchoBeat! Let's make some music!";
+
+    }
+
+
+    /* DOM ELEMENTS - getElementById */
+
+    function showPreference() {
+
+        var name =
+            document.getElementById("name").value;
+
+        var music =
+            document.getElementById("music").value;
+
+        document.getElementById("preference").innerHTML =
+            "Hello " + name +
+            "! Your favourite music is " +
+            music + " 🎵";
+
+    }
+
+
+    /* EVENT 2 - addEventListener */
+
+    var beats = 0;
+
+    document.getElementById("beatButton")
+        .addEventListener("click", countBeat);
+
+
+    function countBeat() {
+
+        beats++;
+
+        document.getElementById("beatCount").innerHTML =
+            beats;
+
+    }
+
+
+    /* EVENT 3 - Contact Form */
+
+    function contactBand() {
+
+        var name =
+            document.getElementById("fanName").value;
+
+        var email =
+            document.getElementById("email").value;
+
+        document.getElementById("contactMessage").innerHTML =
+            "Thanks " + name +
+            "! EchoBeat will contact you at " +
+            email + " 🎤";
+
+    }
+
+
+    /* DOM LOAD EVENT */
+
+    document.addEventListener("DOMContentLoaded", function() {
+
+        console.log("EchoBeat website loaded successfully!");
+
+    });
+
+</script>
+
+</body>
+</html>
